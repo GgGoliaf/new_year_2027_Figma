@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новый год 2027 — Главная</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="page-wrap page-wrap-home">
+        <header class="header header-home">
+            <div class="nav">
+                <a href="index.html" class="logo">Новый год 2027</a>
+                <nav class="nav-links">
+                    <a href="index.html" class="active">Главная</a>
+                    <a href="calendar.html">Адвент-календарь</a>
+                    <a href="movies.html">Новогодняя киноподборка</a>
+                    <a href="guide.html">Новогодний гид</a>
+                </nav>
+            </div>
+        </header>
+
+        <section class="hero">
+            <div class="timer-box">
+                <p class="timer-label">До Нового года осталось</p>
+                <div class="timer-digits" id="countdown">04 : 05 : 30 : 15</div>
+            </div>
+        </section>
+
+        <main class="home-dark">
+            <div class="container">
+                <h2 class="section-title text-center">Подготовься к празднику</h2>
+                <p class="section-subtitle home-subtitle text-center">Выбирай раздел, открывай задания дня и планируй уютные зимние вечера.</p>
+
+                <div class="cards-grid">
+                    <div class="card-brown">
+                        <div>
+                            <h3>Адвент-календарь</h3>
+                            <p>Открывай новое окошко каждый день декабря, выполняй уютные задания и собирай праздничное настроение к Новому году</p>
+                        </div>
+                        <a href="calendar.html" class="btn">Открыть</a>
+                    </div>
+
+                    <div class="card-brown">
+                        <div>
+                            <h3>Кинозал на каникулы</h3>
+                            <p>Выбирай фильм под настроение из праздничной подборки, отмечай просмотренное и делись своей оценкой</p>
+                        </div>
+                        <a href="movies.html" class="btn">Открыть</a>
+                    </div>
+
+                    <div class="card-brown">
+                        <div>
+                            <h3>Новогодний гид</h3>
+                            <p>Интересные факты о Новом годе. Откуда пришли главные зимние традиции и как встречают праздник в разных уголках мира</p>
+                        </div>
+                        <a href="guide.html" class="btn">Открыть</a>
+                    </div>
+                </div>
+
+                <div class="checklist-box">
+                    <div class="checklist-top">
+                        <h3>Успеть до боя курантов</h3>
+                        <div class="progress-wrap">
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="todoProgressFill"></div>
+                            </div>
+                            <span class="progress-text" id="todoProgressText">Выполнено 2 из 5 дел</span>
+                        </div>
+                    </div>
+
+                    <form id="todoForm" class="todo-form">
+                        <input type="text" id="todoInput" placeholder="Добавить новое дело..." required>
+                        <button type="submit" class="btn btn-gold">+ Добавить</button>
+                    </form>
+
+                    <div id="todoList" class="todo-list"></div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-inner">
+                <span>Новый год 2027</span>
+                <a href="#">Наверх</a>
+                <span>Декабрь 2026</span>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

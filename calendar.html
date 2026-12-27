@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новый год 2027 — Адвент-календарь</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="page-wrap">
+        <header class="header">
+            <div class="nav">
+                <a href="index.html" class="logo">Новый год 2027</a>
+                <nav class="nav-links">
+                    <a href="index.html">Главная</a>
+                    <a href="calendar.html" class="active">Адвент-календарь</a>
+                    <a href="movies.html">Новогодняя киноподборка</a>
+                    <a href="guide.html">Новогодний гид</a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="inner-page">
+            <div class="container">
+                <h1 class="section-title text-center">Адвент-календарь декабря</h1>
+                <p class="section-subtitle text-center">Открывай одно окошко каждый день и забирай праздничное задание</p>
+
+                <div class="calendar-layout">
+                    <div id="calendarGrid" class="calendar-grid"></div>
+
+                    <div class="calendar-right">
+                        <div class="calendar-card">
+                            <div>
+                                <div class="day-badges">
+                                    <span id="dayBadge" class="badge-pill">27 декабря</span>
+                                    <span id="daySub" class="badge-pill">Сюрприз дня</span>
+                                </div>
+                                <h3 id="dayTitle">Уютный киновечер</h3>
+                                <p id="dayDesc" class="day-desc">Завари горячий шоколад с маршмеллоу или корицей, выключи верхний свет, включи гирлянду и посмотри один фильм из подборки</p>
+                            </div>
+
+                            <button id="completeDayBtn" class="btn" style="width: 100%;">Отметить выполненным</button>
+                        </div>
+
+                        <div class="calendar-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="calendarProgressFill"></div>
+                            </div>
+                            <span id="calendarProgressText" class="progress-text">Открыто 27 из 31 дня</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-inner">
+                <span>Новый год 2027</span>
+                <a href="#">Наверх</a>
+                <span>Декабрь 2026</span>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

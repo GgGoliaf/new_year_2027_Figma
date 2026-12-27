@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новый год 2027 — Новогодняя киноподборка</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="page-wrap">
+        <header class="header">
+            <div class="nav">
+                <a href="index.html" class="logo">Новый год 2027</a>
+                <nav class="nav-links">
+                    <a href="index.html">Главная</a>
+                    <a href="calendar.html">Адвент-календарь</a>
+                    <a href="movies.html" class="active">Новогодняя киноподборка</a>
+                    <a href="guide.html">Новогодний гид</a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="inner-page">
+            <div class="container">
+                <h1 class="section-title text-center">Новогодняя киноподборка</h1>
+                <p class="section-subtitle text-center">Шесть проверенных фильмов, которые украсят ваши вечера и поднимут праздничное настроение — от золотой классики до волшебных сказок</p>
+
+                <form id="movieForm" class="movie-form">
+                    <input id="movieTitle" type="text" placeholder="Название фильма..." required>
+                    <input id="movieYear" type="number" min="1900" max="2030" placeholder="Год" required>
+                    <input id="movieDuration" type="text" placeholder="Длительность" required>
+                    <select id="movieGenre">
+                        <option value="Комедия">Комедия</option>
+                        <option value="Мультфильм">Мультфильм</option>
+                        <option value="Мелодрама">Мелодрама</option>
+                        <option value="Приключения">Приключения</option>
+                        <option value="Фэнтези">Фэнтези</option>
+                    </select>
+                    <button type="submit" class="btn btn-gold">+ Добавить фильм</button>
+                </form>
+
+                <div id="movieList" class="movies-grid"></div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-inner">
+                <span>Новый год 2027</span>
+                <a href="#">Наверх</a>
+                <span>Декабрь 2026</span>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
